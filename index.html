@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APEX Detailing — Детейлинг-центр в Москве</title>
+  <meta name="description" content="Оклейка кузова плёнкой, полировка, керамика и уход за салоном в московской студии APEX Detailing. Проекты, цены и расчёт стоимости.">
+  <meta name="theme-color" content="#090909">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/porsche.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.8Q7 3.2 8.6 4l12 7q1.6 1 0 2l-12 7Q7 20.8 7 19.2Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+  </svg>
+  <header id="top">
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="APEX Detailing — на главную">
+        <img src="assets/mark.svg" alt="" width="56" height="40">
+        <span>APEX<small>Detailing</small></span>
+      </a>
+      <nav id="navigation" aria-label="Навигация">
+        <a href="#services">Услуги</a>
+        <a href="#projects">Наши работы</a>
+        <a href="#studio">О студии</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="actions">
+        <a class="phone" href="tel:+74950000026">+7 (495) 000-00-26</a>
+        <button class="outline" data-book>Записаться <svg><use href="#up"/></svg></button>
+        <button class="menu" aria-label="Меню" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-label="Детейлинг-центр APEX">
+      <div class="stage">
+        <div class="scene active"><img src="assets/porsche.webp" alt="Красный Porsche 911 GT3 после оклейки плёнкой" fetchpriority="high"></div>
+        <div class="scene"><img src="assets/bmw.webp" alt="Серебристый BMW M4 после полировки"></div>
+        <div class="scene"><img src="assets/mercedes.webp" alt="Чёрный Mercedes-AMG G 63 с керамическим покрытием"></div>
+      </div>
+      <div class="wrap front">
+        <div class="pitch">
+          <div class="eyebrow intro">Детейлинг-центр в Москве</div>
+          <h1><span><b>Искусство</b></span> <span><b>детейлинга</b></span></h1>
+          <p class="intro">Защита кузова, полировка и&nbsp;уход за&nbsp;салоном<br class="wide"> для автомобилей премиум-класса.</p>
+          <div class="cta intro">
+            <button class="primary" data-calc>Рассчитать стоимость <svg><use href="#up"/></svg></button>
+            <button class="watch" data-story><span class="circle"><svg><use href="#play"/></svg></span>Как мы работаем</button>
+          </div>
+        </div>
+        <div class="rail">
+          <div class="pager">
+            <button class="circle prev" aria-label="Предыдущий проект"><svg><use href="#arrow"/></svg></button>
+            <button class="circle next" aria-label="Следующий проект"><svg><use href="#arrow"/></svg></button>
+            <div class="counter"><strong>01</strong><span><i></i></span>03</div>
+          </div>
+          <a class="scroll" href="#services" aria-label="Вниз к услугам"><span></span></a>
+          <button class="feature" aria-live="polite">
+            <span><strong>Porsche 911 GT3</strong><small>Оклейка защитной плёнкой</small></span>
+            <svg><use href="#up"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="block wrap" id="services">
+      <div class="section-title reveal">
+        <h2>Наши услуги</h2>
+        <button class="link" data-calc>Рассчитать стоимость <svg><use href="#up"/></svg></button>
+      </div>
+      <div class="grid services"></div>
+    </section>
+    <section class="block wrap" id="projects">
+      <div class="section-title reveal"><h2>Наши работы</h2><span class="eyebrow">Портфолио APEX</span></div>
+      <div class="grid projects"></div>
+    </section>
+    <section class="block wrap studio reveal" id="studio">
+      <div class="studio-image">
+        <img loading="lazy" src="assets/studio.webp" alt="Мастер APEX протирает капот Porsche перед выдачей">
+        <button class="circle" aria-label="Посмотреть, как мы работаем" data-story><svg><use href="#play"/></svg></button>
+      </div>
+      <div>
+        <div class="eyebrow">О студии</div>
+        <h2>APEX Detailing</h2>
+        <p>С 2018 года мы ухаживаем за автомобилями в Москве. В нашей студии четыре бокса с отдельным освещением для полировки, оклейки и работы с салоном.</p>
+        <p>Перед началом работ мастер осматривает автомобиль вместе с вами. Согласуем смету, пришлём фотографии каждого этапа и покажем, как сохранить результат после первой мойки.</p>
+        <button class="link" data-book>Записаться на осмотр <svg><use href="#up"/></svg></button>
+      </div>
+    </section>
+  </main>
+  <footer id="contacts">
+    <div class="wrap">
+      <div class="section-title reveal">
+        <h2>Контакты</h2>
+        <button class="primary" data-book>Записаться <svg><use href="#up"/></svg></button>
+      </div>
+      <div class="info">
+        <div><small>Телефон</small><a class="phone" href="tel:+74950000026">+7 (495) 000-00-26</a></div>
+        <div><small>Адрес студии</small>Москва, проезд Мастеров, 7к2</div>
+        <div><small>Режим работы</small>Ежедневно с 9:00 до 21:00</div>
+      </div>
+      <div class="bottom">
+        <span>© 2026 APEX Detailing</span>
+        <span>Проект для портфолио. Все данные вымышлены.</span>
+        <a href="#home">Наверх <svg><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
+  <dialog aria-labelledby="modal-heading">
+    <button class="circle close" aria-label="Закрыть"><svg><use href="#close"/></svg></button>
+    <div id="content"></div>
+  </dialog>
+</body>
+</html>
